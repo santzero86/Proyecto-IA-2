@@ -1,1 +1,1 @@
-Pendiente: subir Concreto.ipynb a Google Colab y pegar aquí el enlace con permiso de lectura para el docente.
+https://colab.research.google.com/github/santzero86/Proyecto-IA-2/blob/main/Concreto.ipynb
