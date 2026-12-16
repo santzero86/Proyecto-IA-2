@@ -19,4 +19,10 @@ Descarga el repositorio completo (**Code → Download ZIP**, y descomprime) o cl
 
 En Jupyter selecciona **Run → Run All Cells**. En **«6 · Evaluación y decisión»**, la tabla **Prueba** corresponde a los 201 ensayos reservados. La instalación inicial requiere internet; con las dependencias instaladas, el cuaderno puede trabajar con el CSV local.
 
-[Informe](Informe_Concreto.pdf) · [Diapositivas](Presentacion_Concreto.pdf) · [Datos del curso](concrete.csv) · [Fuente original (UCI)](https://doi.org/10.24432/C5PK67)
+## Reproducibilidad
+
+Las salidas guardadas en el cuaderno vienen de una ejecución en Linux x86-64, la misma arquitectura de Colab y de los equipos con Windows. En un Mac con procesador ARM (chip M) todo coincide salvo el árbol de regresión: sus dos mejores configuraciones casi empatan y el redondeo numérico hace que la búsqueda elija `min_samples_leaf = 3` en lugar de 1. El cuaderno lo explica junto a la tabla del árbol.
+
+## Entregables
+
+[Informe (PDF)](Informe_Concreto.pdf) · [Informe editable (DOCX)](Informe_Concreto.docx) · [Diapositivas (PPTX para Google Slides)](Presentacion_Concreto.pptx) · [Diapositivas (PDF)](Presentacion_Concreto.pdf) · [Datos del curso](concrete.csv) · [Fuente original (UCI)](https://doi.org/10.24432/C5PK67)
